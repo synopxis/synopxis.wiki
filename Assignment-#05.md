@@ -1,7 +1,8 @@
+1. 데이터 로딩
 ![1](https://user-images.githubusercontent.com/113003561/198933357-23bb2a7b-def0-487c-b1ad-0b75d5235831.JPG)
-
+2. 데이터 재투영
 ![2](https://user-images.githubusercontent.com/113003561/198933363-0a6a3723-f4bb-447e-a684-1183278006e6.JPG)
-
+3. 호텔값 추출
 ![3](https://user-images.githubusercontent.com/113003561/198933368-cd74fcbb-478b-4091-a993-f4216c316a6a.JPG)
 
 ![4](https://user-images.githubusercontent.com/113003561/198933379-5d6ed04a-c377-47ca-82f5-135b00edd4d6.JPG)
